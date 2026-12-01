@@ -1,6 +1,6 @@
 # Instagram Content Engagement Analysis (Jan 2025 - Sep 2026)
 
-A follow-up to my [2022-2025 Instagram & Meta Ads analysis](https://github.com/2uira/instagram-meta-ads-performance-analysis). I helped Business Wisdom Institute (BWI) set up a new post-level tracking sheet, then cleaned and analysed **390 Instagram posts across 21 months**, this time doing the cleaning and analysis in **SQL (DuckDB)**.
+A follow-up to my [2022-2025 Instagram & Meta Ads analysis](https://github.com/2uira/instagram-meta-ads-performance-analysis). As an Intern, I helped Business Wisdom Institute (BWI) set up a new post-level tracking sheet, then cleaned and analysed **390 Instagram posts across 21 months**, this time doing the cleaning and analysis in **SQL (DuckDB)**.
 
 **Questions**
 1. Which formats, content types and posting days earn the most engagement?
